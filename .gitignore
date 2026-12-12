@@ -1,0 +1,15 @@
+# Dependencies and logs
+node_modules/
+*.log
+
+# Secrets: never push keys or instance credentials
+.env
+.env.*
+!.env.example
+
+# OS / editor clutter
+.DS_Store
+.vscode/
+
+# Personal notes: kept on this computer only
+_private/

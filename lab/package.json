@@ -1,0 +1,17 @@
+{
+  "name": "servicenow-playground-lab",
+  "version": "1.0.0",
+  "description": "Practice ServiceNow scripting locally: catalog intake, fulfillment, change management, queries, ACLs and integrations, with tests.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "ex": "node tools/run-exercise.js",
+    "check-solutions": "node tools/check-solutions.js",
+    "progress": "node tools/progress.js",
+    "demo": "node tools/demo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
