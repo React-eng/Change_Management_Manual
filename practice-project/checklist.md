@@ -16,6 +16,5 @@ Build in your free Personal Developer Instance (developer.servicenow.com). Keep 
 - [ ] **12. ATF test** — Open the item, set variables, submit, assert the RITM and approval exist.
 - [ ] **13. Document** — README with screenshots + a short screen recording. Export the update set XML to this folder.
 
-## Notes as I build
 
 - 
